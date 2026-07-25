@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BigButton Dial - The Accessible Android Launcher</title>
+    <meta name="description" content="BigButton Dial is a simplified, highly accessible Android launcher designed to keep you connected with family, manage medication schedules, and navigate your phone with ease.">
+    
+    <style>
+        /* CSS Variables matching your app's Compose color palette */
+        :root {
+            --primary-color: #1976D2; /* Standard Blue */
+            --primary-dark: #0D47A1;
+            --accent-color: #00A86B; /* Checkmark Green */
+            --bg-color: #F5F5F5;
+            --text-color: #222222;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            font-size: 18px; /* Large baseline for readability */
+        }
+
+        /* Header & Hero Section */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+
+        header p {
+            font-size: 1.5rem;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+            opacity: 0.9;
+        }
+
+        /* Play Store Badge Placeholder */
+        .play-badge {
+            display: inline-block;
+            background-color: black;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            border: 2px solid rgba(255,255,255,0.2);
+            transition: transform 0.2s;
+        }
+
+        .play-badge:hover {
+            transform: scale(1.05);
+        }
+
+        /* Main Features Layout */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--primary-color);
+        }
+
+        .feature-card.accent {
+            border-top: 5px solid var(--accent-color);
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--primary-dark);
+        }
+
+        .feature-emoji {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* Footer & Play Store Compliance Links */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 40px;
+        }
+
+        footer nav {
+            margin-bottom: 20px;
+        }
+
+        footer nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        footer nav a:hover {
+            text-decoration: underline;
+            color: var(--primary-color);
+        }
+
+        footer p {
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>BigButton Dial™️</h1>
+        <p>The simplified Android launcher that puts your family, health, and daily routine front and center.</p>
+        <!-- Update this href when your Play Store listing is live -->
+        <a href="#" class="play-badge">Get it on Google Play</a>
+    </header>
+
+    <div class="container">
+        <div style="text-align: center; margin-bottom: 20px;">
+            <h2 style="font-size: 2.5rem; color: var(--primary-dark);">Designed for Clarity and Ease</h2>
+        </div>
+
+        <div class="features-grid">
+            <!-- Feature 1 -->
+            <div class="feature-card">
+                <span class="feature-emoji">📱</span>
+                <h3>Simplified Home Screen</h3>
+                <p>Replace your cluttered phone interface with a clean, highly readable layout. Large tactile buttons make calling family members and emergency contacts effortless.</p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="feature-card accent">
+                <span class="feature-emoji">💊</span>
+                <h3>Smart Medication Reminders</h3>
+                <p>Never miss a dose with full-screen, vocalized alerts for your Morning, Lunch, and Evening schedules. Easily acknowledge doses with a single tap.</p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="feature-card">
+                <span class="feature-emoji">🖼️</span>
+                <h3>Dynamic Dashboard</h3>
+                <p>Enjoy a rotating header that displays local weather updates, family photo galleries, and important birthday reminders automatically.</p>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="feature-card">
+                <span class="feature-emoji">🔊</span>
+                <h3>Voice & Haptic Feedback</h3>
+                <p>Navigate with confidence. BigButton Dial utilizes Android's text-to-speech engine to read alerts out loud, paired with clear physical feedback for button presses.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <nav>
+            <!-- Update this link to point to your specific GitHub Pages sub-domain -->
+            <a href="https://privacy.bigbutton-dial.com">Privacy Policy</a>
+            <a href="mailto:support@bigbutton-dial.com">Contact Support</a>
+        </nav>
+        <p>&copy; 2026 BigButton Dial. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
